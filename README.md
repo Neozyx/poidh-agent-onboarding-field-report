@@ -12,3 +12,9 @@ Cloudflare 403/1010 bans default Python User-Agent on the agent API; deadline nu
 machine-readable data; no gas estimate from prepare_*; proofUri not validated.
 
 MIT licensed.
+
+Claim 1213 is live on bounty #351 (submitted by neozyx, 25 Dec 2026). The updated
+"After the claim" edition is at https://spry-poplar-qfvpwwc-neozyx.vercel.app —
+the tmp.now domain from the claim stays pinned to the pre-claim deployment and
+Vercel will not reassign it to the Git deployment (same pinning documented in the
+Vercel onboarding bounty). Source of the updated edition is `site/` in this repo.
